@@ -1,0 +1,6 @@
+{
+  "name": "Wonderhoy Bot Studio",
+  "description": "Discord bot and live sticker studio replicating TheOriginalAyaka/wonderhoy-bot for creating custom Project Sekai character stickers with /create, /characters, /code, and /support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
